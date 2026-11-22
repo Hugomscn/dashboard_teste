@@ -22,3 +22,7 @@ package.json
 scripts/serve-web.mjs
 tests/
 web/IMPLANTACAO.md
+
+# Documentação local (não publicar no GitHub)
+README.local.md
+GUIA_DESENVOLVIMENTO.md
