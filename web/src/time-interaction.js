@@ -23,11 +23,11 @@ export function bindTimeCrosshair(host,{rows,positions,width,height,left,right,t
     const row=rows[index],x=positions[index],y=Math.max(top,Math.min(bottom,cy));
     overlay.setAttribute('visibility','visible');vertical.setAttribute('x1',x);vertical.setAttribute('x2',x);horizontal.setAttribute('y1',y);horizontal.setAttribute('y2',y);
     while(overlay.children.length>2)overlay.lastChild.remove();
-    badge(x,bottom+22,String(row.year));
-    axes.forEach(axis=>badge(axis.side==='right'?width-right+4:left-4,y,axis.format((bottom-y)/(bottom-top)*axis.maximum),axis.side==='right'?'start':'end'));
+    badge(x,bottom+22,String(row.xLabel??row.year));
+    axes.forEach(axis=>badge(axis.side==='right'?width-right+4:left-4,y,axis.format((axis.minimum??0)+(bottom-y)/(bottom-top)*(axis.maximum-(axis.minimum??0))),axis.side==='right'?'start':'end'));
     const items=series.map(s=>({...s,value:row[s.key]}));
     if(axes.length===1)items.sort((a,b)=>(b.value??-Infinity)-(a.value??-Infinity));
-    tip.innerHTML=`<strong>Ano: ${e(row.year)}</strong>${items.map(s=>`<div class="time-tooltip-row"><i style="background:${s.color}"></i><span>${e(s.label)}</span><strong>${e(s.format(s.value))}</strong></div>`).join('')}`;
+    tip.innerHTML=`<strong>${e(row.tooltipTitle??('Ano: '+row.year))}</strong>${items.map(s=>`<div class="time-tooltip-row"><i style="background:${s.color}"></i><span>${e(s.label)}</span><strong>${e(s.format(s.value))}</strong></div>`).join('')}`;
     tip.classList.add('time-tooltip');tip.hidden=false;
     const box=tip.getBoundingClientRect();
     tip.style.left=Math.max(8,Math.min(innerWidth-box.width-8,clientX+16))+'px';tip.style.top=Math.max(8,Math.min(innerHeight-box.height-8,clientY+16))+'px';
@@ -43,7 +43,7 @@ export function bindTimeCrosshair(host,{rows,positions,width,height,left,right,t
   svg.addEventListener('focusin',event=>{
     const mark=event.target.closest('[data-row],[data-combo-row]');if(!mark)return;
     const index=+(mark.dataset.row??mark.dataset.comboRow),box=mark.getBoundingClientRect();
-    const value=rows[index][series[0].key],axis=axes[0],y=Number.isFinite(value)?bottom-value/axis.maximum*(bottom-top):(top+bottom)/2;
+    const value=rows[index][series[0].key],axis=axes[0],y=Number.isFinite(value)?bottom-(value-(axis.minimum??0))/(axis.maximum-(axis.minimum??0))*(bottom-top):(top+bottom)/2;
     show(index,y,box.x,box.y);
   });
   svg.addEventListener('focusout',hide);

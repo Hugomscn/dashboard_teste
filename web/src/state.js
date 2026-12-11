@@ -1,6 +1,6 @@
 import {normalize} from './utils.js';
 import {normalizeYearRange} from './year-range.js';
-export const pages={overview:'Visão geral',territory:'Produção',methodology:'Fontes e metodologia'};
+export const pages={overview:'Visão geral',territory:'Produção',trade:'Comércio exterior','trade-compare':'Comércio exterior (comparativo)',methodology:'Fontes e metodologia'};
 export function defaultFilters(snapshot){return {year:Math.max(...snapshot.metadata.years),start:Math.min(...snapshot.metadata.years),end:Math.max(...snapshot.metadata.years),region:'all',uf:'all',product:'all'};}
 export function normalizeFilters(input,snapshot){
   const defaults=defaultFilters(snapshot),years=snapshot.metadata.years;

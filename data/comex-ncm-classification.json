@@ -1,0 +1,666 @@
+{
+  "version": "1.0.0",
+  "sourceFile": "NCMs utilizados no Informe COMEX Piscicultura_Embrapa.xlsx",
+  "availableGroups": [
+    "Piscicultura",
+    "Reexportação"
+  ],
+  "plannedGroups": [
+    "Camarões",
+    "Ostras e Mexilhões",
+    "Peixes e Ostras vivos",
+    "Pesca",
+    "Algas"
+  ],
+  "differencesFromSpreadsheet": [
+    "Inclusão do código NCM 03046100 (Filés de tilápias congelados) na lista de importação de Piscicultura, ausente na planilha original, para conciliar com os totais do painel CIAqui/Tableau.",
+    "Reclassificação do código NCM 03046290 (Outros filés de peixes, congelados) na importação da espécie \"Bagres\" para \"Pangasius\", conforme exibição oficial no painel CIAqui/Tableau.",
+    "Separação dos 12 códigos NCM de \"Salmões\" na exportação para o grupo \"Reexportação\" (em vez de \"Piscicultura\"), alinhada ao painel CIAqui/Tableau.",
+    "Exclusão dos códigos NCM 15042000 (Gorduras e óleos de peixes) e 05119190 (Outros produtos impróprios para alimentação humana) da exportação de Piscicultura para conciliar com o painel CIAqui/Tableau e o quadro Variação das Exportações.",
+    "Remoção de 8 linhas duplicadas do código NCM 03027300 (Carpas) presentes na aba \"Piscicultura Importação\" da planilha."
+  ],
+  "import": [
+    {
+      "ncm": "03021100",
+      "description": "Trutas frescas, refrigeradas, exceto filés, outras carnes, fígados, etc",
+      "group": "Piscicultura",
+      "species": "Trutas",
+      "product": "Peixes inteiros frescos ou refrigerados"
+    },
+    {
+      "ncm": "03021300",
+      "description": "Salmões-do-pacifico (oncorhynchus nerka, etc), fresco ou refrigerado",
+      "group": "Piscicultura",
+      "species": "Salmões",
+      "product": "Peixes inteiros frescos ou refrigerados"
+    },
+    {
+      "ncm": "03021400",
+      "description": "Salmão-do-atlantico e salmão-do-danubio, fresco ou refrigerado",
+      "group": "Piscicultura",
+      "species": "Salmões",
+      "product": "Peixes inteiros frescos ou refrigerados"
+    },
+    {
+      "ncm": "03027300",
+      "description": "Carpas (Cyprinus carpio, Carassius carassius, etc)",
+      "group": "Piscicultura",
+      "species": "Carpas",
+      "product": "Peixes inteiros frescos ou refrigerados"
+    },
+    {
+      "ncm": "03028931",
+      "description": "Curimatas (prochilodus spp.), fresco ou refrigerado",
+      "group": "Piscicultura",
+      "species": "Curimatas",
+      "product": "Peixes inteiros frescos ou refrigerados"
+    },
+    {
+      "ncm": "03028934",
+      "description": "Traíra (Hoplias malabaricus & h. cf. lacerdae)",
+      "group": "Piscicultura",
+      "species": "Traíra",
+      "product": "Peixes inteiros frescos ou refrigerados"
+    },
+    {
+      "ncm": "03028935",
+      "description": "Piaus (leporinus spp.), fresco ou refrigerado",
+      "group": "Piscicultura",
+      "species": "Piaus",
+      "product": "Peixes inteiros frescos ou refrigerados"
+    },
+    {
+      "ncm": "03031100",
+      "description": "Salmões vermelhos congelados",
+      "group": "Piscicultura",
+      "species": "Salmões",
+      "product": "Peixes inteiros congelados"
+    },
+    {
+      "ncm": "03031200",
+      "description": "Outros salmões-do-pacífico, congelados",
+      "group": "Piscicultura",
+      "species": "Salmões",
+      "product": "Peixes inteiros congelados"
+    },
+    {
+      "ncm": "03031300",
+      "description": "Salmão-do-atlântico e salmão-do-danúbio, congelados",
+      "group": "Piscicultura",
+      "species": "Salmões",
+      "product": "Peixes inteiros congelados"
+    },
+    {
+      "ncm": "03031400",
+      "description": "Trutas (Salmo trutta, Oncorhynchus mykiss, etc.), congeladas",
+      "group": "Piscicultura",
+      "species": "Trutas",
+      "product": "Peixes inteiros congelados"
+    },
+    {
+      "ncm": "03031900",
+      "description": "Outros tipos de salmões, congelados",
+      "group": "Piscicultura",
+      "species": "Salmões",
+      "product": "Peixes inteiros congelados"
+    },
+    {
+      "ncm": "03032410",
+      "description": "Bagre (Ictalurus puntactus) congelado",
+      "group": "Piscicultura",
+      "species": "Bagres",
+      "product": "Peixes inteiros congelados"
+    },
+    {
+      "ncm": "03032500",
+      "description": "Carpas, congeladas",
+      "group": "Piscicultura",
+      "species": "Carpas",
+      "product": "Peixes inteiros congelados"
+    },
+    {
+      "ncm": "03032900",
+      "description": "Outros salmonídeos congelados, exceto filés, outras carnes, etc",
+      "group": "Piscicultura",
+      "species": "Salmões",
+      "product": "Peixes inteiros congelados"
+    },
+    {
+      "ncm": "03038951",
+      "description": "Curimatas (prochilodus spp.), congelados",
+      "group": "Piscicultura",
+      "species": "Curimatas",
+      "product": "Peixes inteiros congelados"
+    },
+    {
+      "ncm": "03038953",
+      "description": "Surubins (congelados), exceto filés, outras carnes, etc",
+      "group": "Piscicultura",
+      "species": "Surubins",
+      "product": "Peixes inteiros congelados"
+    },
+    {
+      "ncm": "03038954",
+      "description": "Traíra (Hoplias malabaricus e H. cf. lacerdae) (congeladas), exceto filés, outras carnes, etc",
+      "group": "Piscicultura",
+      "species": "Traíra",
+      "product": "Peixes inteiros congelados"
+    },
+    {
+      "ncm": "03038955",
+      "description": "Piaus (leporinus spp.) congelados",
+      "group": "Piscicultura",
+      "species": "Piaus",
+      "product": "Peixes inteiros congelados"
+    },
+    {
+      "ncm": "03038962",
+      "description": "Dourada (Brachyplatystoma flavicans), congeladas, exceto filés, outras carnes, etc.",
+      "group": "Piscicultura",
+      "species": "Dourada",
+      "product": "Peixes inteiros congelados"
+    },
+    {
+      "ncm": "03043210",
+      "description": "Filés de bagre (Ictalurus puntactus), frescos, refrigerados ou congelados",
+      "group": "Piscicultura",
+      "species": "Bagres",
+      "product": "Outros filés de peixe"
+    },
+    {
+      "ncm": "03043290",
+      "description": "Filés de outros bagres, frescos, refrigerados ou congelados",
+      "group": "Piscicultura",
+      "species": "Bagres",
+      "product": "Outros filés de peixe"
+    },
+    {
+      "ncm": "03044100",
+      "description": "Filés de salmões-do-pacífico e salmão-do-danúbio",
+      "group": "Piscicultura",
+      "species": "Salmões",
+      "product": "Outros filés de peixe"
+    },
+    {
+      "ncm": "03044200",
+      "description": "Filés de truta (almo trutta, oncorhynchus mykiss, etc)",
+      "group": "Piscicultura",
+      "species": "Trutas",
+      "product": "Filés congelados"
+    },
+    {
+      "ncm": "03045100",
+      "description": "Filés de tilápia, bagre, carpa, enguias, fresco ou refrigerado",
+      "group": "Piscicultura",
+      "species": "Tilápias",
+      "product": "Filés fresco ou refrigerado"
+    },
+    {
+      "ncm": "03045200",
+      "description": "Filé e outras carnes de salmonídeos, fresco ou refrigerado",
+      "group": "Piscicultura",
+      "species": "Salmões",
+      "product": "Filés fresco ou refrigerado"
+    },
+    {
+      "ncm": "03046100",
+      "description": "Filés de tilápias (Oreochromis spp.), congelados",
+      "group": "Piscicultura",
+      "species": "Tilápias",
+      "product": "Filés congelados",
+      "adjustedFromSpreadsheet": true
+    },
+    {
+      "ncm": "03046210",
+      "description": "Filés de bagre (Ictalarus puntactus), congelados",
+      "group": "Piscicultura",
+      "species": "Bagres",
+      "product": "Filés congelados"
+    },
+    {
+      "ncm": "03046290",
+      "description": "Outros filés de peixes, congelados",
+      "group": "Piscicultura",
+      "species": "Pangasius",
+      "product": "Filés congelados",
+      "originalSpeciesInSpreadsheet": "Bagres",
+      "adjustedFromSpreadsheet": true
+    },
+    {
+      "ncm": "03048100",
+      "description": "Filé de salmão-do-pacífico, do-danúbio, do-atlântico, congelado",
+      "group": "Piscicultura",
+      "species": "Salmões",
+      "product": "Filés congelados"
+    },
+    {
+      "ncm": "03048200",
+      "description": "Filés de trutas, congelados",
+      "group": "Piscicultura",
+      "species": "Trutas",
+      "product": "Filés congelados"
+    },
+    {
+      "ncm": "03049300",
+      "description": "Outras carnes de tilápias, bagres, carpas, enguias, congeladas",
+      "group": "Piscicultura",
+      "species": "Tilápias",
+      "product": "Filés congelados"
+    },
+    {
+      "ncm": "03054100",
+      "description": "Salmões-do-pacífico, do atlântico e do danúbio, defumados",
+      "group": "Piscicultura",
+      "species": "Salmões",
+      "product": "Subprodutos de peixes próprios para alimentação humana"
+    },
+    {
+      "ncm": "03054300",
+      "description": "Truta defumada, mesmo em filés",
+      "group": "Piscicultura",
+      "species": "Trutas",
+      "product": "Subprodutos de peixes próprios para alimentação humana"
+    },
+    {
+      "ncm": "16041100",
+      "description": "Preparações e conservas, de salmões, inteiros ou em pedaços, exceto peixes picados",
+      "group": "Piscicultura",
+      "species": "Salmões",
+      "product": "Preparações e conservas"
+    },
+    {
+      "ncm": "16043100",
+      "description": "Caviar",
+      "group": "Piscicultura",
+      "species": "Esturjão",
+      "product": "Caviar"
+    }
+  ],
+  "export": [
+    {
+      "ncm": "03021100",
+      "description": "Trutas frescas, refrigeradas, exceto filés, outras carnes, fígados, etc",
+      "group": "Piscicultura",
+      "species": "Trutas",
+      "product": "Peixes inteiros frescos ou refrigerados"
+    },
+    {
+      "ncm": "03021300",
+      "description": "Salmões-do-pacifico (oncorhynchus nerka, etc), fresco ou refrigerado",
+      "group": "Reexportação",
+      "species": "Salmões",
+      "product": "Peixes inteiros frescos ou refrigerados",
+      "adjustedFromSpreadsheet": true
+    },
+    {
+      "ncm": "03021400",
+      "description": "Salmão-do-atlantico e salmão-do-danubio, fresco ou refrigerado",
+      "group": "Reexportação",
+      "species": "Salmões",
+      "product": "Peixes inteiros frescos ou refrigerados",
+      "adjustedFromSpreadsheet": true
+    },
+    {
+      "ncm": "03021900",
+      "description": "Outros salmonídeos frescos, refrigerados, exceto filés, etc.",
+      "group": "Reexportação",
+      "species": "Salmões",
+      "product": "Peixes inteiros frescos ou refrigerados",
+      "adjustedFromSpreadsheet": true
+    },
+    {
+      "ncm": "03024600",
+      "description": "Bijupira (Rachycentron canadum), fresco ou refrigerado",
+      "group": "Piscicultura",
+      "species": "Bijupira",
+      "product": "Peixes inteiros frescos ou refrigerados"
+    },
+    {
+      "ncm": "03027100",
+      "description": "Tilápias (oreochromis spp.), frescas ou refrigeradas",
+      "group": "Piscicultura",
+      "species": "Tilápias",
+      "product": "Peixes inteiros frescos ou refrigerados"
+    },
+    {
+      "ncm": "03027210",
+      "description": "Bagre (Ictalurus puntactus), fresco ou refrigerado",
+      "group": "Piscicultura",
+      "species": "Bagres",
+      "product": "Peixes inteiros frescos ou refrigerados"
+    },
+    {
+      "ncm": "03027290",
+      "description": "Outros bagres frescos ou refrigerados",
+      "group": "Piscicultura",
+      "species": "Bagres",
+      "product": "Peixes inteiros frescos ou refrigerados"
+    },
+    {
+      "ncm": "03027300",
+      "description": "Carpas (Cyprinus carpio, Carassius carassius, etc)",
+      "group": "Piscicultura",
+      "species": "Carpas",
+      "product": "Peixes inteiros frescos ou refrigerados"
+    },
+    {
+      "ncm": "03028931",
+      "description": "Curimatas (prochilodus spp.), fresco ou refrigerado",
+      "group": "Piscicultura",
+      "species": "Curimatas",
+      "product": "Peixes inteiros frescos ou refrigerados"
+    },
+    {
+      "ncm": "03028932",
+      "description": "Tilápias (tilápia,sarotherodon,danakilia); seus híbridos",
+      "group": "Piscicultura",
+      "species": "Tilápias",
+      "product": "Peixes inteiros frescos ou refrigerados"
+    },
+    {
+      "ncm": "03028933",
+      "description": "Surubins (pseudoplatystoma spp.), frescos ou refrigerados",
+      "group": "Piscicultura",
+      "species": "Surubins",
+      "product": "Peixes inteiros frescos ou refrigerados"
+    },
+    {
+      "ncm": "03028934",
+      "description": "Traíra (Hoplias malabaricus & h. cf. lacerdae)",
+      "group": "Piscicultura",
+      "species": "Traíra",
+      "product": "Peixes inteiros frescos ou refrigerados"
+    },
+    {
+      "ncm": "03028935",
+      "description": "Piaus (leporinus spp.), fresco ou refrigerado",
+      "group": "Piscicultura",
+      "species": "Piaus",
+      "product": "Peixes inteiros frescos ou refrigerados"
+    },
+    {
+      "ncm": "03028937",
+      "description": "Pirarucu (Arapaima gigas), fresco ou refrigerado",
+      "group": "Piscicultura",
+      "species": "Pirarucu",
+      "product": "Peixes inteiros frescos ou refrigerados"
+    },
+    {
+      "ncm": "03028943",
+      "description": "Pacu (Piaractus mesopotamicus), fr. ou refrig.",
+      "group": "Piscicultura",
+      "species": "Pacu",
+      "product": "Peixes inteiros frescos ou refrigerados"
+    },
+    {
+      "ncm": "03028944",
+      "description": "Tambaqui (Colossoma macropomum)",
+      "group": "Piscicultura",
+      "species": "Tambaqui",
+      "product": "Peixes inteiros frescos ou refrigerados"
+    },
+    {
+      "ncm": "03031100",
+      "description": "Salmões vermelhos congelados",
+      "group": "Reexportação",
+      "species": "Salmões",
+      "product": "Peixes inteiros congelados",
+      "adjustedFromSpreadsheet": true
+    },
+    {
+      "ncm": "03031200",
+      "description": "Outros salmões-do-pacífico, congelados",
+      "group": "Reexportação",
+      "species": "Salmões",
+      "product": "Peixes inteiros congelados",
+      "adjustedFromSpreadsheet": true
+    },
+    {
+      "ncm": "03031300",
+      "description": "Salmão-do-atlântico e salmão-do-danúbio, congelados",
+      "group": "Reexportação",
+      "species": "Salmões",
+      "product": "Peixes inteiros congelados",
+      "adjustedFromSpreadsheet": true
+    },
+    {
+      "ncm": "03031400",
+      "description": "Trutas (Salmo trutta, Oncorhynchus mykiss, etc.), congeladas",
+      "group": "Piscicultura",
+      "species": "Trutas",
+      "product": "Peixes inteiros congelados"
+    },
+    {
+      "ncm": "03031900",
+      "description": "Outros tipos de salmões, congelados",
+      "group": "Reexportação",
+      "species": "Salmões",
+      "product": "Peixes inteiros congelados",
+      "adjustedFromSpreadsheet": true
+    },
+    {
+      "ncm": "03032300",
+      "description": "Tilápias (oreochromis spp.), congeladas",
+      "group": "Piscicultura",
+      "species": "Tilápias",
+      "product": "Peixes inteiros congelados"
+    },
+    {
+      "ncm": "03032410",
+      "description": "Bagre (Ictalurus puntactus) congelado",
+      "group": "Piscicultura",
+      "species": "Bagres",
+      "product": "Peixes inteiros congelados"
+    },
+    {
+      "ncm": "03032500",
+      "description": "Carpas, congeladas",
+      "group": "Piscicultura",
+      "species": "Carpas",
+      "product": "Peixes inteiros congelados"
+    },
+    {
+      "ncm": "03032900",
+      "description": "Outros salmonídeos congelados, exceto filés, outras carnes, etc",
+      "group": "Reexportação",
+      "species": "Salmões",
+      "product": "Peixes inteiros congelados",
+      "adjustedFromSpreadsheet": true
+    },
+    {
+      "ncm": "03038951",
+      "description": "Curimatas (prochilodus spp.), congelados",
+      "group": "Piscicultura",
+      "species": "Curimatas",
+      "product": "Peixes inteiros congelados"
+    },
+    {
+      "ncm": "03038952",
+      "description": "Tilápias (Tilapia spp., Sarotherodon spp., Danakilia spp.; seus híbridos), congeladas, exceto filés, outras carnes, etc",
+      "group": "Piscicultura",
+      "species": "Tilápias",
+      "product": "Peixes inteiros congelados"
+    },
+    {
+      "ncm": "03038953",
+      "description": "Surubins (congelados), exceto filés, outras carnes, etc",
+      "group": "Piscicultura",
+      "species": "Surubins",
+      "product": "Peixes inteiros congelados"
+    },
+    {
+      "ncm": "03038954",
+      "description": "Traíra (Hoplias malabaricus e H. cf. lacerdae) (congeladas), exceto filés, outras carnes, etc",
+      "group": "Piscicultura",
+      "species": "Traíra",
+      "product": "Peixes inteiros congelados"
+    },
+    {
+      "ncm": "03038955",
+      "description": "Piaus (leporinus spp.) congelados",
+      "group": "Piscicultura",
+      "species": "Piaus",
+      "product": "Peixes inteiros congelados"
+    },
+    {
+      "ncm": "03038956",
+      "description": "Pirarucu (congelado), exceto filés, outras carnes, etc",
+      "group": "Piscicultura",
+      "species": "Pirarucu",
+      "product": "Peixes inteiros congelados"
+    },
+    {
+      "ncm": "03038963",
+      "description": "Pacu (Piaractus mesopotamicus), congelado, exceto filés, outras carnes, etc.",
+      "group": "Piscicultura",
+      "species": "Pacu",
+      "product": "Peixes inteiros congelados"
+    },
+    {
+      "ncm": "03038964",
+      "description": "Tambaqui (Colossoma macropomum) congelado, exceto filés, outras carnes, etc",
+      "group": "Piscicultura",
+      "species": "Tambaqui",
+      "product": "Peixes inteiros congelados"
+    },
+    {
+      "ncm": "03038965",
+      "description": "Tambacu (hibrido de tambaqui e pacu), congelado, exceto filé, etc",
+      "group": "Piscicultura",
+      "species": "Tambacu",
+      "product": "Peixes inteiros congelados"
+    },
+    {
+      "ncm": "03043100",
+      "description": "Filés de tilápias (frescos, refrigerados ou congelados)",
+      "group": "Piscicultura",
+      "species": "Tilápias",
+      "product": "Filés fresco ou refrigerado"
+    },
+    {
+      "ncm": "03043210",
+      "description": "Filés de bagre (Ictalurus puntactus), frescos, refrigerados ou congelados",
+      "group": "Piscicultura",
+      "species": "Bagres",
+      "product": "Outros filés de peixe"
+    },
+    {
+      "ncm": "03043290",
+      "description": "Filés de outros bagres, frescos, refrigerados ou congelados",
+      "group": "Piscicultura",
+      "species": "Bagres",
+      "product": "Outros filés de peixe"
+    },
+    {
+      "ncm": "03044100",
+      "description": "Filés de salmões-do-pacífico e salmão-do-danúbio",
+      "group": "Reexportação",
+      "species": "Salmões",
+      "product": "Outros filés de peixe",
+      "adjustedFromSpreadsheet": true
+    },
+    {
+      "ncm": "03044200",
+      "description": "Filés de truta (almo trutta, oncorhynchus mykiss, etc)",
+      "group": "Piscicultura",
+      "species": "Trutas",
+      "product": "Filés congelados"
+    },
+    {
+      "ncm": "03045100",
+      "description": "Filés de tilápia, bagre, carpa, enguias, fresco ou refrigerado",
+      "group": "Piscicultura",
+      "species": "Tilápias",
+      "product": "Filés fresco ou refrigerado"
+    },
+    {
+      "ncm": "03045200",
+      "description": "Filé e outras carnes de salmonídeos, fresco ou refrigerado",
+      "group": "Reexportação",
+      "species": "Salmões",
+      "product": "Filés fresco ou refrigerado",
+      "adjustedFromSpreadsheet": true
+    },
+    {
+      "ncm": "03046100",
+      "description": "Filés de tilápias (Oreochromis spp.), congelados",
+      "group": "Piscicultura",
+      "species": "Tilápias",
+      "product": "Filés congelados"
+    },
+    {
+      "ncm": "03046210",
+      "description": "Filés de bagre (Ictalarus puntactus), congelados",
+      "group": "Piscicultura",
+      "species": "Bagres",
+      "product": "Filés congelados"
+    },
+    {
+      "ncm": "03046290",
+      "description": "Outros filés de peixes, congelados",
+      "group": "Piscicultura",
+      "species": "Bagres",
+      "product": "Filés congelados"
+    },
+    {
+      "ncm": "03048100",
+      "description": "Filé de salmão-do-pacífico, do-danúbio, do-atlântico, congelado",
+      "group": "Reexportação",
+      "species": "Salmões",
+      "product": "Filés congelados",
+      "adjustedFromSpreadsheet": true
+    },
+    {
+      "ncm": "03048200",
+      "description": "Filés de trutas, congelados",
+      "group": "Piscicultura",
+      "species": "Trutas",
+      "product": "Filés congelados"
+    },
+    {
+      "ncm": "03049300",
+      "description": "Outras carnes de tilápias, bagres, carpas, enguias, congeladas",
+      "group": "Piscicultura",
+      "species": "Tilápias",
+      "product": "Filés congelados"
+    },
+    {
+      "ncm": "03054100",
+      "description": "Salmões-do-pacífico, do atlântico e do danúbio, defumados",
+      "group": "Reexportação",
+      "species": "Salmões",
+      "product": "Subprodutos de peixes próprios para alimentação humana",
+      "adjustedFromSpreadsheet": true
+    },
+    {
+      "ncm": "03054300",
+      "description": "Truta defumada, mesmo em filés",
+      "group": "Piscicultura",
+      "species": "Trutas",
+      "product": "Subprodutos de peixes próprios para alimentação humana"
+    },
+    {
+      "ncm": "03055200",
+      "description": "Peixes secos, exceto subprodutos comestíveis de peixes, mesmo salgados, mas não defumados: tilápias, bagres, carpas, perca-do-nilo e peixes cabeça-de-serpente",
+      "group": "Piscicultura",
+      "species": "Tilápias",
+      "product": "Subprodutos de peixes próprios para alimentação humana"
+    }
+  ],
+  "excludedFromPisciculturaExport": [
+    {
+      "ncm": "05119190",
+      "description": "Outros produtos de peixes, etc, impróprios para alimentação humana",
+      "originalSpeciesInSpreadsheet": "Tilápias",
+      "product": "Outros subprodutos de peixe impróprio para alimentação humana",
+      "reason": "Outros produtos de peixes impróprios para alimentação humana: excluído de Piscicultura na exportação para conciliar com o painel CIAqui/Tableau e com o quadro Variação das Exportações."
+    },
+    {
+      "ncm": "15042000",
+      "description": "Gorduras e óleos de peixes e respectivas frações, exceto óleos de fígados",
+      "originalSpeciesInSpreadsheet": "Tilápias",
+      "product": "Gorduras e óleos de peixes, exceto óleos de fígado",
+      "reason": "Gorduras e óleos de peixes: excluído de Piscicultura na exportação para conciliar com o painel CIAqui/Tableau e com o quadro Variação das Exportações."
+    }
+  ]
+}
