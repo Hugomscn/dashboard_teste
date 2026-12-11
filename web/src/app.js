@@ -1,7 +1,7 @@
 import {captureTemporalCharts,animateTemporalCharts} from './time-interaction.js';
 import {sum,ratio,annualChange,group,history,scopeProduction,scopeMunicipalities,comparisonRows,number,compact,money,compactMoney,percent,signedPercent} from './model.js';
 import {escapeHtml as e,regionColors,palette,downloadCsv} from './utils.js';
-import {pages,defaultFilters,normalizeFilters,domainFilters,filterTable} from './state.js';
+import {pages,showMethodology,defaultFilters,normalizeFilters,domainFilters,filterTable} from './state.js';
 import {drawBars,drawPie,drawLine,hideTooltip} from './charts.js';
 import {geographicContext,geographicStepBack} from './territory.js';
 import {yearRangeMarkup,bindYearRange,normalizeYearRange} from './year-range.js';
@@ -94,9 +94,10 @@ function ensureTrade({needWorld=false}={}){
 function readUrl(){
   const params=new URL(location.href).searchParams;
   const requested=params.get('pagina')??params.get('tab')??'overview';
-  if(tradeCompareEmbed)page=requested==='methodology'?'methodology':'trade-compare';
-  else if(tradeEmbed)page=summaryEmbed?'trade':(requested==='methodology'?'methodology':'trade');
-  else if(productionEmbed)page=requested==='methodology'?'methodology':'territory';
+  const allowMethodology=showMethodology&&requested==='methodology';
+  if(tradeCompareEmbed)page=allowMethodology?'methodology':'trade-compare';
+  else if(tradeEmbed)page=summaryEmbed?'trade':(allowMethodology?'methodology':'trade');
+  else if(productionEmbed)page=allowMethodology?'methodology':'territory';
   else page=['municipalities','products','themes','poles'].includes(requested)?'territory':Object.hasOwn(pages,requested)?requested:'overview';
 
   let incoming={year:params.get('ano'),start:params.get('inicio'),end:params.get('fim'),region:params.get('regiao'),uf:params.get('uf'),product:params.get('especie')??params.get('produto')};
@@ -270,6 +271,7 @@ function sourceSection(queryId){
     ${(source.links??[]).filter(link=>/^https?:\/\//.test(link.href)).map(link=>`<p><a href="${e(link.href)}" target="_blank" rel="noopener noreferrer">${e(link.label)} ↗</a></p>`).join('')}</section>`;
 }
 function showSource(){
+  if(!showMethodology)return;
   page='methodology';views[page]??=defaultFilters(snapshot);updateUrl();render();window.scrollTo({top:0,behavior:'instant'});
 }
 function card(id,title,content,{rows=[],queryIds=['production'],note='',className='',columns,headerControls=''}={}){
@@ -534,7 +536,9 @@ function render(){
     ?`Fonte: MDIC · Comex Stat${tradeMeta?` · Dados de ${tradeMeta.latestYear} até ${e(tradeMeta.latestMonthName)}`:''}`
     :'Fonte: IBGE/SIDRA · Pesquisa da Pecuária Municipal';
 
-  app.innerHTML=`${embeddedMode?embeddedHeader:fullHeader}<main id="conteudo">${viewContext}<div class="page-content ${!embeddedMode&&renderedPage!==null&&renderedPage!==page?'page-enter':''}">${body}</div><footer>${footerSource} ${compactMode?`<a href="${e(fullSourcesUrl.href)}" target="_blank" rel="noopener noreferrer">Fontes e metodologia ↗</a>`:'<button data-action="sources">Fontes e metodologia</button>'}</footer></main>`;
+  const footerMethodology=showMethodology?` ${compactMode?`<a href="${e(fullSourcesUrl.href)}" target="_blank" rel="noopener noreferrer">Fontes e metodologia ↗</a>`:'<button data-action="sources">Fontes e metodologia</button>'}`:'';
+
+  app.innerHTML=`${embeddedMode?embeddedHeader:fullHeader}<main id="conteudo">${viewContext}<div class="page-content ${!embeddedMode&&renderedPage!==null&&renderedPage!==page?'page-enter':''}">${body}</div><footer>${footerSource}${footerMethodology}</footer></main>`;
   const headerEl=app.querySelector('.site-header');
   if(headerEl)document.documentElement.style.setProperty('--header-height',headerEl.offsetHeight+'px');
   renderedPage=page;renderedRange=rangeKey;
